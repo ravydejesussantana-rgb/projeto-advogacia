@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+<title>Andrade & Vilela Advocacia | Escritório de Advocacia em São Paulo</title>
+<meta name="description" content="Escritório de advocacia em São Paulo especializado em Direito Civil, Família, Trabalhista, Empresarial, Previdenciário e do Consumidor. Atendimento jurídico personalizado com estratégia e experiência.">
+<meta name="keywords" content="escritório de advocacia em São Paulo, advogado em São Paulo, advocacia em São Paulo, consultoria jurídica, atendimento jurídico em São Paulo">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://andradevilela.adv.br/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Andrade & Vilela Advocacia | Escritório de Advocacia em São Paulo">
+<meta property="og:description" content="Defendemos seus direitos com estratégia, experiência e compromisso. Atendimento jurídico especializado em São Paulo e região.">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://andradevilela.adv.br/">
+
+<!-- Favicon -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230F1B2D'/%3E%3Cpath d='M32 14 L32 50 M20 22 L44 22 M20 22 L14 34 L26 34 Z M44 22 L38 34 L50 34 Z' stroke='%23B08D57' stroke-width='2.2' fill='none' stroke-linejoin='round'/%3E%3C/svg%3E">
+
+<!-- Schema.org -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LegalService",
+  "name": "Andrade & Vilela Advocacia",
+  "image": "",
+  "description": "Escritório de advocacia em São Paulo especializado em Direito Civil, Família, Trabalhista, Empresarial, Previdenciário e do Consumidor.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "[Endereço completo a inserir]",
+    "addressLocality": "São Paulo",
+    "addressRegion": "SP",
+    "addressCountry": "BR"
+  },
+  "areaServed": "São Paulo, SP",
+  "telephone": "+55 11 0000-0000",
+  "priceRange": "$$"
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --navy: #0F1B2D;
+  --navy-soft: #16233A;
+  --navy-line: #263453;
+  --off: #FAF8F3;
+  --off-alt: #F1ECE1;
+  --gold: #AD8A54;
+  --gold-light: #CDAD78;
+  --ink: #1A2230;
+  --ink-muted: #5C6577;
+  --white: #FFFFFF;
+  --radius: 2px;
+  --max: 1180px;
+}
+
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:'Inter',sans-serif;
+  color:var(--ink);
+  background:var(--off);
+  line-height:1.6;
+  overflow-x:hidden;
+  font-weight:400;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{list-style:none;}
+button{font-family:inherit;cursor:pointer;border:none;background:none;}
+h1,h2,h3,h4{font-family:'Newsreader',serif;font-weight:500;color:var(--navy);line-height:1.15;letter-spacing:-0.01em;}
+.container{width:100%;max-width:var(--max);margin:0 auto;padding:0 24px;}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;}
+@media (prefers-reduced-motion: reduce){
+  *{animation-duration:0.001ms !important;transition-duration:0.001ms !important;}
+}
+
+/* ---------- Header ---------- */
+header{
+  position:fixed;top:0;left:0;right:0;z-index:1000;
+  background:rgba(15,27,45,0.0);
+  transition:background .35s ease, box-shadow .35s ease, backdrop-filter .35s ease;
+  padding:22px 0;
+}
+header.scrolled{
+  background:rgba(15,27,45,0.94);
+  backdrop-filter:blur(8px);
+  padding:14px 0;
+  box-shadow:0 8px 24px rgba(0,0,0,0.18);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;}
+.logo{display:flex;align-items:center;gap:10px;color:var(--off);}
+.logo svg{width:30px;height:30px;flex-shrink:0;}
+.logo-text{font-family:'Newsreader',serif;font-size:19px;letter-spacing:0.01em;color:var(--off);}
+.logo-text strong{color:var(--gold-light);font-weight:500;}
+nav.desktop-nav{display:flex;gap:38px;}
+nav.desktop-nav a{
+  color:var(--off);font-size:14.5px;font-weight:400;position:relative;padding:4px 0;
+  opacity:0.88;transition:opacity .25s ease;
+}
+nav.desktop-nav a:hover{opacity:1;}
+nav.desktop-nav a::after{
+  content:'';position:absolute;bottom:0;left:0;width:0;height:1px;background:var(--gold-light);
+  transition:width .3s ease;
+}
+nav.desktop-nav a:hover::after{width:100%;}
+.nav-cta{
+  display:inline-flex;align-items:center;gap:8px;
+  background:var(--gold);color:var(--navy);
+  padding:11px 22px;font-size:14px;font-weight:500;
+  border-radius:var(--radius);transition:background .25s ease;
+}
+.nav-cta:hover{background:var(--gold-light);}
+.hamburger{display:none;flex-direction:column;gap:5px;width:26px;z-index:1100;background:none;}
+.hamburger span{display:block;height:2px;background:var(--off);border-radius:2px;transition:.3s;}
+.hamburger.active span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+.hamburger.active span:nth-child(2){opacity:0;}
+.hamburger.active span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+
+.mobile-menu{
+  position:fixed;inset:0;background:var(--navy);
+  z-index:1050;display:flex;flex-direction:column;justify-content:center;
+  padding:32px;transform:translateX(100%);transition:transform .4s cubic-bezier(.4,0,.2,1);
+}
+.mobile-menu.open{transform:translateX(0);}
+.mobile-menu a{
+  color:var(--off);font-family:'Newsreader',serif;font-size:28px;padding:14px 0;
+  border-bottom:1px solid var(--navy-line);
+}
+.mobile-menu .nav-cta{margin-top:28px;text-align:center;justify-content:center;}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;min-height:100vh;
+  background:var(--navy);
+  display:flex;align-items:center;
+  padding:130px 0 70px;
+  overflow:hidden;
+}
+.hero::before{
+  content:'';position:absolute;inset:0;
+  background:
+    radial-gradient(ellipse 700px 500px at 82% 15%, rgba(173,138,84,0.10), transparent 60%),
+    linear-gradient(180deg, rgba(15,27,45,1) 0%, rgba(22,35,58,1) 100%);
+  z-index:0;
+}
+.hero-grid{
+  position:relative;z-index:2;
+  display:block;width:100%;max-width:680px;
+}
+.hero-eyebrow{
+  display:flex;align-items:center;gap:10px;margin-bottom:26px;
+  color:var(--gold-light);font-size:14px;letter-spacing:0.02em;
+}
+.hero-eyebrow .rule{width:34px;height:1px;background:var(--gold-light);}
+.hero h1{
+  color:var(--off);font-size:clamp(34px, 4.6vw, 58px);
+  max-width:14ch;margin-bottom:26px;
+}
+.hero p.lead{
+  color:rgba(250,248,243,0.72);font-size:17px;max-width:46ch;margin-bottom:38px;font-weight:300;
+}
+.hero-ctas{display:flex;gap:16px;flex-wrap:wrap;}
+.btn-primary{
+  background:var(--gold);color:var(--navy);padding:15px 28px;font-size:14.5px;font-weight:500;
+  border-radius:var(--radius);transition:background .25s ease, transform .25s ease;
+  display:inline-block;
+}
+.btn-primary:hover{background:var(--gold-light);transform:translateY(-1px);}
+.btn-secondary{
+  border:1px solid rgba(250,248,243,0.35);color:var(--off);padding:14px 27px;font-size:14.5px;
+  border-radius:var(--radius);transition:border-color .25s ease, background .25s ease;
+  display:inline-block;
+}
+.btn-secondary:hover{border-color:var(--gold-light);background:rgba(250,248,243,0.04);}
+
+.hero-scroll{
+  position:absolute;bottom:30px;left:50%;transform:translateX(-50%);z-index:2;
+  display:flex;flex-direction:column;align-items:center;gap:8px;color:rgba(250,248,243,0.45);font-size:12px;
+}
+.hero-scroll .line{width:1px;height:34px;background:linear-gradient(rgba(173,138,84,0.9), transparent);animation:scrollpulse 2.2s ease-in-out infinite;}
+@keyframes scrollpulse{0%,100%{opacity:.3;}50%{opacity:1;}}
+
+/* ---------- Section basics ---------- */
+section{padding:100px 0;}
+.section-head{max-width:640px;margin-bottom:56px;}
+.eyebrow{display:flex;align-items:center;gap:10px;margin-bottom:16px;color:var(--gold);font-size:13.5px;}
+.eyebrow .rule{width:28px;height:1px;background:var(--gold);}
+.section-head h2{font-size:clamp(28px,3.2vw,40px);margin-bottom:16px;}
+.section-head p{color:var(--ink-muted);font-size:16px;max-width:52ch;}
+.section-head.center{margin-left:auto;margin-right:auto;text-align:center;}
+.section-head.center .eyebrow{justify-content:center;}
+.section-head.center p{margin-left:auto;margin-right:auto;}
+
+/* ---------- Sobre ---------- */
+.about{background:var(--off);}
+.about-grid{display:block;max-width:720px;}
+.about-visual{position:relative;}
+.about-visual svg{width:100%;height:auto;border-radius:var(--radius);}
+.about-visual .frame-line{
+  position:absolute;top:20px;left:-20px;width:100%;height:100%;
+  border:1px solid var(--gold);z-index:-1;
+}
+.about-copy p{color:var(--ink-muted);margin-bottom:18px;font-size:16px;max-width:56ch;}
+.about-stats{display:flex;gap:44px;margin-top:36px;flex-wrap:wrap;}
+.stat b{display:block;font-family:'Newsreader',serif;font-size:34px;color:var(--navy);font-weight:500;}
+.stat span{font-size:13.5px;color:var(--ink-muted);}
+
+/* ---------- Áreas ---------- */
+.areas{background:var(--navy);}
+.areas .section-head h2, .areas .section-head p{color:var(--off);}
+.areas .section-head p{color:rgba(250,248,243,0.65);}
+.areas-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--navy-line);border:1px solid var(--navy-line);}
+.area-card{
+  background:var(--navy-soft);padding:38px 32px;
+  transition:background .3s ease;
+}
+.area-card:hover{background:#1c2c48;}
+.area-card .icon{width:38px;height:38px;margin-bottom:22px;color:var(--gold-light);}
+.area-card h3{color:var(--off);font-size:19px;margin-bottom:10px;font-weight:500;}
+.area-card p{color:rgba(250,248,243,0.6);font-size:14.5px;}
+
+/* ---------- Diferenciais ---------- */
+.diff{background:var(--off-alt);}
+.diff-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:0;border-top:1px solid rgba(15,27,45,0.12);}
+.diff-item{
+  padding:30px 20px 30px 0;border-bottom:1px solid rgba(15,27,45,0.12);
+}
+.diff-item:not(:last-child){border-right:1px solid rgba(15,27,45,0.12);padding-right:24px;}
+.diff-item b{display:block;font-family:'Newsreader',serif;color:var(--navy);font-size:17px;margin-bottom:8px;font-weight:500;}
+.diff-item p{font-size:13.5px;color:var(--ink-muted);}
+
+/* ---------- Como ajudamos ---------- */
+.process{background:var(--off);}
+.process-list{display:grid;grid-template-columns:repeat(4,1fr);gap:0;position:relative;}
+.process-list::before{
+  content:'';position:absolute;top:19px;left:6%;right:6%;height:1px;background:var(--gold);opacity:0.35;
+}
+.process-step{position:relative;padding-right:24px;}
+.process-num{
+  width:40px;height:40px;border-radius:50%;background:var(--navy);color:var(--gold-light);
+  display:flex;align-items:center;justify-content:center;font-family:'Newsreader',serif;font-size:17px;
+  margin-bottom:22px;position:relative;z-index:1;
+}
+.process-step h3{font-size:17.5px;margin-bottom:8px;}
+.process-step p{color:var(--ink-muted);font-size:14px;}
+
+/* ---------- Depoimentos ---------- */
+.testimonials{background:var(--navy-soft);}
+.testimonials .section-head h2{color:var(--off);}
+.testimonials .section-head p{color:rgba(250,248,243,0.62);}
+.test-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;}
+.test-card{
+  background:var(--navy);padding:34px 30px;border-radius:var(--radius);border:1px solid var(--navy-line);
+}
+.test-quote{color:var(--gold-light);font-family:'Newsreader',serif;font-size:30px;line-height:1;margin-bottom:14px;}
+.test-card p.body{color:rgba(250,248,243,0.78);font-size:15px;margin-bottom:24px;font-style:italic;}
+.test-name{color:var(--off);font-size:14.5px;font-weight:500;}
+.test-role{color:rgba(250,248,243,0.5);font-size:13px;}
+
+/* ---------- CTA Final ---------- */
+.cta-final{
+  background:linear-gradient(120deg, var(--navy) 0%, #1a2b47 100%);
+  padding:90px 0;text-align:center;position:relative;
+}
+.cta-final h2{color:var(--off);font-size:clamp(26px,3.4vw,38px);margin-bottom:16px;}
+.cta-final p{color:rgba(250,248,243,0.68);max-width:48ch;margin:0 auto 34px;font-size:16px;}
+
+/* ---------- Contato ---------- */
+.contact{background:var(--off);}
+.contact-grid{display:grid;grid-template-columns:0.85fr 1.15fr;gap:60px;}
+.contact-info h3{font-size:22px;margin-bottom:22px;}
+.info-row{display:flex;gap:16px;margin-bottom:22px;align-items:flex-start;}
+.info-row .icon{width:20px;height:20px;color:var(--gold);flex-shrink:0;margin-top:3px;}
+.info-row b{display:block;font-size:14.5px;margin-bottom:2px;color:var(--navy);}
+.info-row span, .info-row a{font-size:14.5px;color:var(--ink-muted);}
+.map-box{
+  margin-top:26px;height:200px;border-radius:var(--radius);
+  background:var(--off-alt);border:1px dashed rgba(15,27,45,0.25);
+  display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;
+}
+.map-box span{font-size:13px;color:var(--ink-muted);}
+
+.contact-form{background:var(--white);padding:40px;border-radius:var(--radius);border:1px solid rgba(15,27,45,0.08);}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:18px;}
+.field{display:flex;flex-direction:column;gap:7px;margin-bottom:18px;}
+.field label{font-size:13px;color:var(--ink-muted);}
+.field input, .field select, .field textarea{
+  border:1px solid rgba(15,27,45,0.16);padding:13px 14px;font-size:14.5px;font-family:inherit;
+  border-radius:var(--radius);background:var(--off);transition:border-color .2s ease;
+  color:var(--ink);
+}
+.field input:focus, .field select:focus, .field textarea:focus{
+  outline:none;border-color:var(--gold);background:var(--white);
+}
+.field textarea{resize:vertical;min-height:110px;}
+.submit-btn{
+  background:var(--navy);color:var(--off);padding:15px 30px;font-size:14.5px;font-weight:500;
+  border-radius:var(--radius);width:100%;transition:background .25s ease;
+}
+.submit-btn:hover{background:#1c2c48;}
+.form-note{font-size:12.5px;color:var(--ink-muted);margin-top:12px;text-align:center;}
+
+/* ---------- Footer ---------- */
+footer{background:var(--navy);padding:70px 0 28px;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 0.8fr 0.8fr 1fr;gap:44px;margin-bottom:56px;}
+.footer-logo{display:flex;align-items:center;gap:10px;margin-bottom:16px;}
+.footer-logo svg{width:26px;height:26px;}
+.footer-logo span{font-family:'Newsreader',serif;font-size:18px;color:var(--off);}
+.footer-about p{color:rgba(250,248,243,0.55);font-size:13.5px;max-width:34ch;margin-bottom:20px;}
+.footer-social{display:flex;gap:14px;}
+.footer-social a{
+  width:34px;height:34px;border:1px solid var(--navy-line);border-radius:50%;
+  display:flex;align-items:center;justify-content:center;color:var(--off);
+  transition:border-color .25s ease, color .25s ease;
+}
+.footer-social a:hover{border-color:var(--gold-light);color:var(--gold-light);}
+.footer-col h4{color:var(--off);font-size:14.5px;margin-bottom:18px;font-weight:500;font-family:'Inter',sans-serif;}
+.footer-col ul li{margin-bottom:11px;}
+.footer-col ul li a, .footer-col p{color:rgba(250,248,243,0.58);font-size:13.5px;}
+.footer-col ul li a:hover{color:var(--gold-light);}
+.footer-bottom{
+  border-top:1px solid var(--navy-line);padding-top:24px;
+  display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;
+}
+.footer-bottom p{color:rgba(250,248,243,0.4);font-size:12.5px;}
+.footer-bottom .legal-links{display:flex;gap:20px;}
+.footer-bottom .legal-links a{color:rgba(250,248,243,0.4);font-size:12.5px;}
+.footer-bottom .legal-links a:hover{color:var(--gold-light);}
+
+/* ---------- WhatsApp float ---------- */
+.wa-float{
+  position:fixed;bottom:22px;right:22px;z-index:900;
+  width:56px;height:56px;background:#1FAE55;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:0 8px 20px rgba(0,0,0,0.25);
+  transition:transform .25s ease;
+}
+.wa-float:hover{transform:scale(1.06);}
+.wa-float svg{width:28px;height:28px;color:#fff;}
+
+/* ---------- Reveal on scroll (single orchestrated pattern) ---------- */
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .7s ease, transform .7s ease;}
+.reveal.in{opacity:1;transform:translateY(0);}
+
+/* =====================================================
+   TABLET (≤1024px)
+===================================================== */
+@media (max-width:1024px){
+  .container{padding:0 22px;}
+  .hero{padding-top:150px;text-align:left;}
+  .about-grid{gap:44px;}
+  .areas-grid{grid-template-columns:repeat(2,1fr);}
+  .diff-grid{grid-template-columns:repeat(3,1fr);}
+  .diff-item:nth-child(3n){border-right:none;}
+  .process-list{grid-template-columns:repeat(2,1fr);gap:36px;}
+  .process-list::before{display:none;}
+  .test-grid{grid-template-columns:1fr 1fr;}
+  .contact-grid{grid-template-columns:1fr;gap:44px;}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:36px 30px;}
+}
+
+/* =====================================================
+   MOBILE (≤680px)
+===================================================== */
+@media (max-width:680px){
+  section{padding:70px 0;}
+  .container{padding:0 20px;}
+  nav.desktop-nav, .nav-cta{display:none;}
+  .hamburger{display:flex;}
+  header{padding:18px 0;}
+  header.scrolled{padding:14px 0;}
+  .hero{min-height:auto;padding:120px 0 60px;}
+  .hero h1{font-size:32px;max-width:100%;}
+  .hero p.lead{font-size:15.5px;max-width:100%;}
+  .hero-ctas{flex-direction:column;width:100%;}
+  .hero-ctas a{text-align:center;width:100%;}
+  .hero-scroll{display:none;}
+
+  .section-head{margin-bottom:36px;}
+  .section-head h2{font-size:26px;}
+
+  .about-stats{gap:28px;}
+  .stat b{font-size:28px;}
+
+  .areas-grid{grid-template-columns:1fr;}
+  .area-card{padding:30px 24px;}
+
+  .diff-grid{grid-template-columns:1fr;border-top:none;}
+  .diff-item{border-right:none !important;padding:22px 0;}
+
+  .process-list{grid-template-columns:1fr;gap:28px;}
+
+  .test-grid{grid-template-columns:1fr;}
+
+  .cta-final{padding:64px 0;}
+  .cta-final .hero-ctas{justify-content:center;}
+
+  .contact-form{padding:26px 22px;}
+  .form-row{grid-template-columns:1fr;gap:0;}
+
+  .footer-grid{grid-template-columns:1fr;gap:34px;}
+  .footer-bottom{flex-direction:column;align-items:flex-start;}
+
+  .wa-float{width:50px;height:50px;bottom:16px;right:16px;}
+  .wa-float svg{width:24px;height:24px;}
+}
+
+@media (max-width:360px){
+  .hero h1{font-size:28px;}
+  .btn-primary, .btn-secondary{padding:14px 20px;font-size:14px;}
+}
+</style>
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header id="siteHeader">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo">
+      <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M32 10 L32 54 M18 20 L46 20 M18 20 L10 34 L26 34 Z M46 20 L38 34 L54 34 Z" stroke="#CDAD78" stroke-width="2.4" stroke-linejoin="round"/>
+      </svg>
+      <span class="logo-text">Andrade & <strong>Vilela</strong></span>
+    </a>
+    <nav class="desktop-nav">
+      <a href="#sobre">Sobre</a>
+      <a href="#areas">Áreas de Atuação</a>
+      <a href="#diferenciais">Diferenciais</a>
+      <a href="#depoimentos">Depoimentos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a href="#contato" class="nav-cta">Fale com um advogado</a>
+    <button class="hamburger" id="hamburger" aria-label="Abrir menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#sobre">Sobre</a>
+  <a href="#areas">Áreas de Atuação</a>
+  <a href="#diferenciais">Diferenciais</a>
+  <a href="#depoimentos">Depoimentos</a>
+  <a href="#contato">Contato</a>
+  <a href="#contato" class="nav-cta">Fale com um advogado</a>
+</div>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="top">
+  <div class="container hero-grid">
+    <div>
+      <div class="hero-eyebrow"><span class="rule"></span>Escritório de advocacia em São Paulo</div>
+      <h1>Defendemos seus direitos com estratégia, experiência e compromisso.</h1>
+      <p class="lead">Atuamos com atendimento jurídico especializado em São Paulo e região, unindo análise criteriosa, estratégia bem definida e acompanhamento próximo em cada etapa do seu caso.</p>
+      <div class="hero-ctas">
+        <a href="#contato" class="btn-primary">Fale com um advogado</a>
+        <a href="#sobre" class="btn-secondary">Conheça nosso escritório</a>
+      </div>
+    </div>
+  </div>
+  <div class="hero-scroll"><span>role</span><div class="line"></div></div>
+</section>
+
+<!-- ================= SOBRE ================= -->
+<section class="about" id="sobre">
+  <div class="container about-grid">
+    <div class="about-copy reveal">
+      <div class="eyebrow"><span class="rule"></span>Sobre o escritório</div>
+      <h2>Tradição jurídica e visão estratégica em São Paulo.</h2>
+      <p>O Andrade & Vilela Advocacia é um escritório de advocacia com sede em São Paulo, construído sobre uma base de rigor técnico, escuta atenta e compromisso genuíno com o resultado de cada cliente.</p>
+      <p>Acreditamos que cada caso exige uma leitura própria. Por isso, unimos experiência prática à construção de estratégias personalizadas, sempre com transparência sobre prazos, custos e possibilidades reais.</p>
+      <p>Atendemos pessoas físicas e empresas em São Paulo e região, com a proximidade de um escritório local e o padrão de um atendimento verdadeiramente profissional.</p>
+      <div class="about-stats">
+        <div class="stat"><b>18+</b><span>anos de atuação</span></div>
+        <div class="stat"><b>1.200+</b><span>casos conduzidos</span></div>
+        <div class="stat"><b>6</b><span>áreas de especialização</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ÁREAS DE ATUAÇÃO ================= -->
+<section class="areas" id="areas">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow"><span class="rule"></span>Áreas de atuação</div>
+      <h2>Orientação jurídica especializada, do primeiro contato à solução.</h2>
+      <p>Atuação abrangente para atender diferentes necessidades jurídicas, sempre com profundidade técnica e atenção individual a cada caso.</p>
+    </div>
+  </div>
+  <div class="container" style="padding:0 24px 0;">
+    <div class="areas-grid">
+      <div class="area-card reveal">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 3v18M5 8h14M7 8l-3 6a3 3 0 0 0 6 0l-3-6zM17 8l-3 6a3 3 0 0 0 6 0l-3-6z"/></svg>
+        <h3>Direito Civil</h3>
+        <p>Contratos, responsabilidade civil, questões patrimoniais e disputas entre particulares, com foco em soluções seguras e eficazes.</p>
+      </div>
+      <div class="area-card reveal">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 4a3 3 0 1 1 0 6 3 3 0 0 1 0-6zM5 20c0-3.5 3-6 7-6s7 2.5 7 6"/></svg>
+        <h3>Direito de Família</h3>
+        <p>Divórcio, guarda, pensão alimentícia e planejamento sucessório, conduzidos com sensibilidade e clareza em cada etapa.</p>
+      </div>
+      <div class="area-card reveal">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="4" y="8" width="16" height="12" rx="1"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        <h3>Direito Trabalhista</h3>
+        <p>Defesa de direitos trabalhistas para empregados e empresas, da orientação preventiva à representação em processos.</p>
+      </div>
+      <div class="area-card reveal">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="7" width="18" height="13" rx="1"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
+        <h3>Direito Empresarial</h3>
+        <p>Estruturação societária, contratos comerciais e suporte jurídico contínuo para empresas de diferentes portes.</p>
+      </div>
+      <div class="area-card reveal">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg>
+        <h3>Direito Previdenciário</h3>
+        <p>Aposentadorias, benefícios por incapacidade e revisões junto ao INSS, com acompanhamento técnico detalhado.</p>
+      </div>
+      <div class="area-card reveal">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M6 9h12l-1 10a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2L6 9zM9 9V6a3 3 0 0 1 6 0v3"/></svg>
+        <h3>Direito do Consumidor</h3>
+        <p>Defesa de direitos em relações de consumo, incluindo cobranças indevidas, produtos e serviços com falhas.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DIFERENCIAIS ================= -->
+<section class="diff" id="diferenciais">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow"><span class="rule"></span>Diferenciais</div>
+      <h2>Por que clientes escolhem o Andrade & Vilela.</h2>
+    </div>
+    <div class="diff-grid">
+      <div class="diff-item reveal">
+        <b>Atendimento personalizado</b>
+        <p>Cada cliente é ouvido individualmente, sem respostas padronizadas.</p>
+      </div>
+      <div class="diff-item reveal">
+        <b>Estratégia jurídica</b>
+        <p>Planejamento cuidadoso antes de qualquer decisão ou ação processual.</p>
+      </div>
+      <div class="diff-item reveal">
+        <b>Transparência</b>
+        <p>Comunicação clara sobre prazos, custos e possíveis desfechos.</p>
+      </div>
+      <div class="diff-item reveal">
+        <b>Experiência profissional</b>
+        <p>Anos de prática em diferentes áreas do direito, em São Paulo.</p>
+      </div>
+      <div class="diff-item reveal">
+        <b>Compromisso com o cliente</b>
+        <p>Acompanhamento próximo do início ao encerramento de cada caso.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= COMO PODEMOS AJUDAR ================= -->
+<section class="process">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow"><span class="rule"></span>Como podemos ajudar</div>
+      <h2>Um processo simples, do primeiro contato ao acompanhamento.</h2>
+    </div>
+    <div class="process-list">
+      <div class="process-step reveal">
+        <div class="process-num">1</div>
+        <h3>Entre em contato</h3>
+        <p>Você entra em contato com o escritório pelo canal de sua preferência.</p>
+      </div>
+      <div class="process-step reveal">
+        <div class="process-num">2</div>
+        <h3>Analisamos seu caso</h3>
+        <p>Avaliamos sua situação de forma individualizada e detalhada.</p>
+      </div>
+      <div class="process-step reveal">
+        <div class="process-num">3</div>
+        <h3>Definimos a estratégia</h3>
+        <p>Apresentamos a estratégia jurídica mais adequada ao seu caso.</p>
+      </div>
+      <div class="process-step reveal">
+        <div class="process-num">4</div>
+        <h3>Acompanhamos o processo</h3>
+        <p>Seguimos ao seu lado durante todas as etapas até a solução.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DEPOIMENTOS ================= -->
+<section class="testimonials" id="depoimentos">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow"><span class="rule"></span>Depoimentos</div>
+      <h2>A confiança de quem já foi atendido.</h2>
+    </div>
+    <div class="test-grid">
+      <div class="test-card reveal">
+        <div class="test-quote">"</div>
+        <p class="body">Fui atendido com muita atenção e clareza durante todo o processo. Me senti seguro em cada etapa.</p>
+        <div class="test-name">Cliente Pessoa Física</div>
+        <div class="test-role">Direito de Família</div>
+      </div>
+      <div class="test-card reveal">
+        <div class="test-quote">"</div>
+        <p class="body">Equipe extremamente preparada. A estratégia apresentada fez toda a diferença no resultado final.</p>
+        <div class="test-name">Cliente Empresarial</div>
+        <div class="test-role">Direito Empresarial</div>
+      </div>
+      <div class="test-card reveal">
+        <div class="test-quote">"</div>
+        <p class="body">Profissionalismo do início ao fim. Recomendo para quem busca um escritório sério em São Paulo.</p>
+        <div class="test-name">Cliente Pessoa Física</div>
+        <div class="test-role">Direito do Consumidor</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CTA FINAL ================= -->
+<section class="cta-final">
+  <div class="container">
+    <h2 class="reveal">Precisa de orientação jurídica?</h2>
+    <p class="reveal">O primeiro passo é conversar com um profissional. Fale hoje mesmo com nosso escritório em São Paulo e entenda suas opções.</p>
+    <div class="hero-ctas reveal" style="display:flex;justify-content:center;">
+      <a href="#contato" class="btn-primary">Fale com nosso escritório</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTATO ================= -->
+<section class="contact" id="contato">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow"><span class="rule"></span>Contato</div>
+      <h2>Vamos conversar sobre o seu caso.</h2>
+      <p>Atendimento jurídico em São Paulo. Entre em contato pelo canal de sua preferência ou preencha o formulário abaixo.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <h3>Informações de contato</h3>
+        <div class="info-row">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15.5a2 2 0 0 1-2.2 2A18 18 0 0 1 3.5 3.2 2 2 0 0 1 5.5 1h3a1 1 0 0 1 1 .8l1 4.5a1 1 0 0 1-.3 1L8.5 9a13 13 0 0 0 6.5 6.5l1.7-1.7a1 1 0 0 1 1-.3l4.5 1a1 1 0 0 1 .8 1v3z"/></svg>
+          <div><b>WhatsApp / Telefone</b><span>(11) 0000-0000</span></div>
+        </div>
+        <div class="info-row">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          <div><b>E-mail</b><a href="mailto:contato@andradevilela.adv.br">contato@andradevilela.adv.br</a></div>
+        </div>
+        <div class="info-row">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          <div><b>Endereço</b><span>[Endereço completo a inserir] — São Paulo, SP</span></div>
+        </div>
+        <div class="info-row">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          <div><b>Horário de atendimento</b><span>Segunda a sexta, 9h às 18h</span></div>
+        </div>
+        <div class="map-box"><span>Espaço reservado para o mapa do Google Maps<br>com a localização do escritório em São Paulo</span></div>
+      </div>
+
+      <form class="contact-form reveal" id="contactForm">
+        <div class="form-row">
+          <div class="field">
+            <label for="nome">Nome completo</label>
+            <input type="text" id="nome" name="nome" required>
+          </div>
+          <div class="field">
+            <label for="telefone">Telefone / WhatsApp</label>
+            <input type="tel" id="telefone" name="telefone" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="field">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+          <div class="field">
+            <label for="area">Área de interesse</label>
+            <select id="area" name="area">
+              <option>Direito Civil</option>
+              <option>Direito de Família</option>
+              <option>Direito Trabalhista</option>
+              <option>Direito Empresarial</option>
+              <option>Direito Previdenciário</option>
+              <option>Direito do Consumidor</option>
+              <option>Outro</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="mensagem">Mensagem</label>
+          <textarea id="mensagem" name="mensagem" placeholder="Conte brevemente sobre o seu caso" required></textarea>
+        </div>
+        <button type="submit" class="submit-btn">Enviar mensagem</button>
+        <p class="form-note">Suas informações são tratadas com sigilo profissional.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <div class="footer-logo">
+          <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M32 10 L32 54 M18 20 L46 20 M18 20 L10 34 L26 34 Z M46 20 L38 34 L54 34 Z" stroke="#CDAD78" stroke-width="2.4" stroke-linejoin="round"/></svg>
+          <span>Andrade & Vilela Advocacia</span>
+        </div>
+        <p>Escritório de advocacia em São Paulo, com atuação estratégica e comprometida em Direito Civil, Família, Trabalhista, Empresarial, Previdenciário e do Consumidor.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+          <a href="#" aria-label="LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="7" y1="10" x2="7" y2="17"/><circle cx="7" cy="7" r="1"/><path d="M11 17v-4a2 2 0 0 1 4 0v4"/><line x1="11" y1="10" x2="11" y2="17"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Links rápidos</h4>
+        <ul>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#areas">Áreas de atuação</a></li>
+          <li><a href="#depoimentos">Depoimentos</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Áreas</h4>
+        <ul>
+          <li><a href="#areas">Direito Civil</a></li>
+          <li><a href="#areas">Direito de Família</a></li>
+          <li><a href="#areas">Direito Trabalhista</a></li>
+          <li><a href="#areas">Direito Empresarial</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Localização</h4>
+        <p>Atendimento jurídico em São Paulo, SP e região.</p>
+        <p style="margin-top:8px;">[Endereço completo a inserir]</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Andrade & Vilela Advocacia. Todos os direitos reservados.</p>
+      <div class="legal-links">
+        <a href="#">Política de Privacidade</a>
+        <a href="#">Termos de Uso</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- WhatsApp float button -->
+<a class="wa-float" href="https://wa.me/5511000000000?text=Ol%C3%A1%2C%20gostaria%20de%20falar%20com%20um%20advogado." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.87.5 3.62 1.44 5.13L2 22l5.11-1.53a9.87 9.87 0 0 0 4.93 1.33h.01c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.13c-.24.68-1.4 1.3-1.93 1.38-.5.08-1.13.11-1.83-.11-.42-.13-.96-.31-1.65-.6-2.9-1.25-4.8-4.16-4.94-4.35-.14-.19-1.18-1.57-1.18-3 0-1.42.75-2.12 1.02-2.41.27-.29.58-.36.78-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.83 2 .9 2.15.07.15.12.32.02.52-.1.19-.15.31-.29.48-.14.17-.3.37-.43.5-.14.14-.29.29-.13.57.17.29.75 1.24 1.6 2.01 1.1 1 2.03 1.3 2.32 1.45.29.14.46.12.63-.07.17-.19.72-.83.91-1.11.19-.29.38-.24.63-.14.26.1 1.65.78 1.93.92.29.14.48.21.55.33.07.12.07.68-.17 1.35z"/></svg>
+</a>
+
+<script>
+// Header scroll state
+const header = document.getElementById('siteHeader');
+window.addEventListener('scroll', () => {
+  header.classList.toggle('scrolled', window.scrollY > 40);
+});
+
+// Mobile menu toggle
+const hamburger = document.getElementById('hamburger');
+const mobileMenu = document.getElementById('mobileMenu');
+hamburger.addEventListener('click', () => {
+  hamburger.classList.toggle('active');
+  mobileMenu.classList.toggle('open');
+});
+mobileMenu.querySelectorAll('a').forEach(a => {
+  a.addEventListener('click', () => {
+    hamburger.classList.remove('active');
+    mobileMenu.classList.remove('open');
+  });
+});
+
+// Reveal on scroll
+const revealEls = document.querySelectorAll('.reveal');
+const io = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('in');
+      io.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.15 });
+revealEls.forEach(el => io.observe(el));
+
+// Contact form (demo - no backend wired yet)
+const form = document.getElementById('contactForm');
+form.addEventListener('submit', (e) => {
+  e.preventDefault();
+  const btn = form.querySelector('.submit-btn');
+  const original = btn.textContent;
+  btn.textContent = 'Mensagem enviada';
+  btn.style.background = '#1FAE55';
+  setTimeout(() => {
+    btn.textContent = original;
+    btn.style.background = '';
+    form.reset();
+  }, 2600);
+});
+</script>
+
+</body>
+</html>
